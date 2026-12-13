@@ -25,6 +25,10 @@ configs:
 
 # Data Room Security Register dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25144025.svg)](https://doi.org/10.5281/zenodo.25144025)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25144025 (all versions: https://doi.org/10.5281/zenodo.25144024).
+
 What data room vendors say on their own websites about certifications, encryption, key control, hosting, access controls, AI and vulnerability reporting, quoted word for word with the page and the read date, plus the TLS and HSTS settings their public endpoints accept.
 
 Source site: https://dataroomsecurityregister.com/ (the method, the reading rules and the update log are published there). Version 2026.12.1.
