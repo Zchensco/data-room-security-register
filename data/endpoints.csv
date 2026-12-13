@@ -1,0 +1,142 @@
+vendor,host,role,tls_1_0,tls_1_1,tls_1_2,tls_1_3,hsts,http_redirects_to_https,security_txt,checked_on
+Admincontrol,admincontrol.com,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Admincontrol,login.admincontrol.net,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,,False,2026-12-06
+Agora Data Rooms,agorareal.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+AGORA Trust Rooms,www.agora-secureware.com,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+AGORA Trust Rooms,collaboration.agora-secureware.ch,sign-in,False,False,True,False,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Anduin Data Room,anduintransact.com,website,False,False,True,True,max-age=31536000,True,True,2026-12-06
+AngelList Data Room,www.angellist.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+AngelList Data Room,venture.angellist.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Ansarada,www.ansarada.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Ansarada,os.ansarada.com,sign-in,True,True,True,True,,True,False,2026-12-06
+AnyShare,share.anysoft.ai,website,False,False,True,True,max-age=63072000; includeSubDomains,True,True,2026-12-06
+AvePoint Confide,www.avepoint.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Aversure,www.aversure.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Aversure,dataroom.aversure.com,sign-in,True,True,True,True,max-age=63072000,True,False,2026-12-06
+Beamprobe,beamprobe.com,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,True,2026-12-06
+Blin Data Room,www.blindataroom.com,website,False,False,True,True,,False,False,2026-12-06
+Boundeal VDR,boundeal.com,website,False,False,True,True,,True,False,2026-12-06
+Boundeal VDR,app.boundeal.com,sign-in,False,False,True,True,,True,False,2026-12-06
+Brainloop,brainloop.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Capbase,capbase.com,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+CapLinked,www.caplinked.com,website,False,False,True,True,,True,False,2026-12-06
+CapLinked,secure.caplinked.com,sign-in,False,False,True,False,max-age=631138519,True,False,2026-12-06
+Carta Data Rooms,support.carta.com,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Clara Data Room,clara.co,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Clara Data Room,app.clara.co,sign-in,False,False,True,True,,True,False,2026-12-06
+Clinked,www.clinked.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Clinked,clinked.app,sign-in,False,False,True,True,max-age=31536000 ; includeSubDomains,True,False,2026-12-06
+Cool Life Vault Rooms,www.coollife.io,website,False,False,True,True,,True,False,2026-12-06
+DataRooms.com,www.datarooms.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+dataroomX,www.dataroomx.de,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Datasite,www.datasite.com,website,False,False,True,True,max-age=63072000,True,True,2026-12-06
+Datasite,app.global.datasite.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,True,2026-12-06
+DealDone SECUDO,www.dealdone.pl,website,False,False,True,True,max-age=31556952,True,False,2026-12-06
+DealRoom,dealroom.net,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+DealVDR,dealvdr.com,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+DealVDR,users.finsight.com,sign-in,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+DeelTrix,deeltrix.com,website,False,False,True,True,,True,False,2026-12-06
+DeelTrix,godeeltrix.com,sign-in,False,False,True,True,max-age=31536000,True,False,2026-12-06
+DFIN Venue,www.dfinsolutions.com,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Digify,digify.com,website,False,False,True,True,,True,False,2026-12-06
+Diliforce VDR (formerly ContractZen),www.diliforce.com,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Diliforce VDR (formerly ContractZen),my.contractzen.com,sign-in,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Diligent,www.diligent.com,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+DiliTrust Data Room,www.dilitrust.com,website,False,False,True,True,,False,False,2026-12-06
+Dillien,dillien.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Dillien,app.vdr.dillien.com,sign-in,True,True,True,True,max-age=31536000; includeSubDomains; preload,False,False,2026-12-06
+DocKosha,www.dockosha.com,website,False,False,True,True,max-age=31536000,True,True,2026-12-06
+DocSend,www.docsend.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+DocullyVDR,docullyvdr.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+DocullyVDR,services.docullyvdr.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Document Vault,documentvault.uk,website,False,False,True,True,,True,False,2026-12-06
+docurex,www.docurex.com,website,False,False,True,True,,True,False,2026-12-06
+Drooms,drooms.com,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,True,2026-12-06
+Drooms,web.drooms.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,True,True,2026-12-06
+DueDash DataVault,duedash.com,website,False,False,True,True,,True,False,2026-12-06
+eDataRooms,edatarooms.com,website,False,False,True,True,max-age=63072000; includeSubDomains,True,False,2026-12-06
+Ellty,www.ellty.com,website,False,False,True,False,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Eqvista Virtual Data Room,eqvista.com,website,False,False,True,True,,True,False,2026-12-06
+Eqvista Virtual Data Room,app.eqvista.com,sign-in,False,False,True,True,,True,False,2026-12-06
+EthosData,www.ethosdata.com,website,False,False,True,False,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+Fabasoft Contracts External Area,www.fabasoft.com,website,False,False,True,True,max-age=63072000; preload,True,True,2026-12-06
+Fabasoft Contracts External Area,cloud.fabasoft.com,sign-in,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+FileCloud VDR,www.filecloud.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+FinBursa 360 Virtual Data Room,finbursa.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Firmex,www.firmex.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Firmex,login.firmex.com,sign-in,False,False,True,True,max-age=63072000,True,False,2026-12-06
+FirmRoom,firmroom.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+FirmsData,www.firmsdata.com,website,False,False,True,True,,True,False,2026-12-06
+Fordata,fordatagroup.com,website,True,True,True,True,,True,False,2026-12-06
+Foundersuite Data Room,foundersuite.com,website,True,True,True,True,,True,False,2026-12-06
+FTAPI Virtueller Datenraum,www.ftapi.com,website,False,False,True,True,max-age=300,True,False,2026-12-06
+Glasscubes Virtual Data Room,www.glasscubes.com,website,False,False,True,True,,True,False,2026-12-06
+Glasscubes Virtual Data Room,my.glasscubes.com,sign-in,False,False,True,True,max-age=31536000;includeSubDomains,True,False,2026-12-06
+Govern 365 Virtual Data Room,www.govern365.com,website,False,False,True,True,max-age=15552000; includeSubDomains; preload,True,False,2026-12-06
+H1 Vault,vdr.h1.io,website,False,False,True,True,,True,False,2026-12-06
+HighQ Virtual Data Rooms,legal.thomsonreuters.com,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+HighQ Virtual Data Rooms,www.thomsonreuters.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+HummingDeck,hummingdeck.com,website,True,True,True,True,,True,False,2026-12-06
+Ideals,www.idealsvdr.com,website,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Imprima,www.imprima.com,website,False,False,True,True,,True,False,2026-12-06
+Imprima,live.irooms.net,sign-in,False,False,True,False,max-age=15552000; includeSubDomains,True,False,2026-12-06
+Intralinks,www.intralinks.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+InvestorFlow Data Room,www.investorflow.com,website,False,False,True,True,max-age=31622400,True,False,2026-12-06
+Juniper Square Data Rooms,www.junipersquare.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Kahootz Virtual Data Rooms,kahootz.com,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+Kiteworks Virtual Data Rooms,www.kiteworks.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Kiteworks Virtual Data Rooms,community.accellion.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Knovos Rooms,www.knovos.com,website,False,False,True,True,,False,False,2026-12-06
+LegalTech VDR,www.legaltech.co.jp,website,True,True,True,False,,True,False,2026-12-06
+Lightserve,lightserve.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Locklizard Secure Data Room,www.locklizard.com,website,False,False,True,False,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Mage,www.magelegal.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,True,2026-12-06
+MergerAI,www.mergerai.co,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Midaxo,www.midaxo.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+MinuteBox Virtual Data Room,www.minutebox.com,website,False,False,True,True,,True,False,2026-12-06
+MinuteBox Virtual Data Room,app.minutebox.com,sign-in,False,False,True,True,max-age=15768001; includeSubDomains,True,False,2026-12-06
+Multipartner M|VDR,www.multipartner.com,website,False,False,True,True,max-age=63072000;  preload,False,False,2026-12-06
+netfiles Data Room,www.netfiles.com,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+netfiles Data Room,auth.netfiles.de,sign-in,False,False,True,True,max-age=63072000; includeSubDomains,True,False,2026-12-06
+Nextcloud Virtual Data Room,nextcloud.com,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+Onehub,www.onehub.com,website,False,False,True,False,max-age=15768000,True,False,2026-12-06
+Onehub,ws.onehub.com,sign-in,False,False,True,False,max-age=15768000,True,False,2026-12-06
+ONLYOFFICE DocSpace Virtual Data Rooms,www.onlyoffice.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,True,2026-12-06
+Orangedox,www.orangedox.com,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,False,False,2026-12-06
+Orangedox,app.orangedox.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Pageform,pageform.io,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Pageform,app.pageform.io,sign-in,False,False,True,True,,True,False,2026-12-06
+Papermark,www.papermark.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Peony,www.peony.ink,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,True,2026-12-06
+Peony,app.peony.ink,sign-in,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Pitchwise,www.pitchwise.se,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Pitchwise,app.pitchwise.se,sign-in,True,True,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+Plox,www.tryplox.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Plox,app.tryplox.com,sign-in,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Projectfusion,www.projectfusion.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+RCM Virtual Deal Rooms,www.rcm1.com,website,False,False,True,True,,True,False,2026-12-06
+RCM Virtual Deal Rooms,my.rcm1.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+RecordsKeeper.AI Secure Data Rooms,www.recordskeeper.ai,website,True,True,True,True,,True,False,2026-12-06
+Right2Data,right2data.in,website,False,False,True,True,max-age=31536000; includeSubDomains; preload,True,False,2026-12-06
+Safelink Expero,safelinkhub.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+SecureDocs (Onit),www.onit.com,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,False,2026-12-06
+SecureDocs (Onit),login.securedocs.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+SeedLegals Data Room,seedlegals.com,website,False,False,True,True,,True,False,2026-12-06
+SeedLegals Data Room,app.seedlegals.com,sign-in,False,False,True,True,max-age=63072000; includeSubdomains; preload,True,False,2026-12-06
+ShareVault,sharevault.com,website,False,False,True,True,max-age=15552000; includeSubDomains; preload,True,True,2026-12-06
+SmartRoom,smartroom.com,website,False,False,True,True,,True,False,2026-12-06
+SmartRoom,secure.smartroom.com,sign-in,False,False,True,True,max-age=31536000; includeSubdomains; preload,,False,2026-12-06
+SpaceNexus,www.spacenexus.net,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Sterling VDR,www.sterlingvdr.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+TransfertPro Data Room,www.transfertpro.com,website,False,False,True,False,,True,False,2026-12-06
+Tresorit Engage,tresorit.com,website,False,False,True,True,max-age=31536000,True,True,2026-12-06
+Tresorit Engage,web.tresorit.com,sign-in,False,False,True,True,max-age=31536000,True,False,2026-12-06
+TrueDataShare,truedatashare.com,website,True,True,True,False,max-age=31536000;,True,False,2026-12-06
+Vetting Vault,vettingvault.com,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Virtual Vaults,www.virtualvaults.com,website,False,False,True,True,max-age=31536000,True,False,2026-12-06
+Virtual Vaults,secure.virtualvaults.com,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
+Visible Data Rooms,visible.vc,website,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Visible Data Rooms,app.visible.vc,sign-in,False,False,True,True,max-age=63072000,True,False,2026-12-06
+Vitrium Vault,www.vitrium.com,website,False,False,False,True,,True,False,2026-12-06
+Waafir,www.waafir.io,website,False,False,True,True,max-age=63072000; includeSubDomains; preload,True,True,2026-12-06
+Waafir,app.waafir.io,sign-in,False,False,True,True,max-age=31536000; includeSubDomains,True,False,2026-12-06
